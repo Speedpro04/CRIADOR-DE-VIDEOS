@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+_work/
+assets/avatars/*.mp4
+assets/avatars/*.png
+!assets/avatars/.gitkeep
+*.mp4
+*.wav
+*.mp3
+!assets/music/*.mp3

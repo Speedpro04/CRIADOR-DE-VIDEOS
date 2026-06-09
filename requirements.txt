@@ -1,0 +1,29 @@
+# --- API / fila ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+celery==5.4.0
+redis==5.2.1
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+# --- roteiro (LLM) ---
+google-generativeai==0.8.3      # Gemini
+anthropic==0.42.0               # Claude (Solara AI)
+
+# --- TTS fallback (sem GPU) ---
+gTTS==2.5.4
+
+# --- storage / entrega ---
+supabase==2.11.0
+httpx==0.28.1
+
+# --- util ---
+python-dotenv==1.0.1
+
+# OBS: FFmpeg é dependência de SISTEMA (não pip). Instale e deixe no PATH.
+#   Windows:  winget install Gyan.FFmpeg
+#   Linux:    apt-get install ffmpeg
+#
+# OmniVoice e MuseTalk NÃO entram aqui: rodam em GPU (Modal/RunPod) como
+# serviço separado. Esta engine os chama via HTTP (ver app/pipeline/stages).
